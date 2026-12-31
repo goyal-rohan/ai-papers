@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI-generated results · Rohan Goyal</title>
+  <meta name="description" content="AI-generated papers in mathematics and theoretical computer science, with comments by Rohan Goyal.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav aria-label="Related links">
+    <a href="https://goyal-rohan.github.io/"><span aria-hidden="true">←</span> Personal Homepage</a>
+  </nav>
+
+  <header class="intro">
+    <h1>AI-generated results</h1>
+    <p>Here I (Rohan Goyal) collect AI-generated results and notes in mathematics and theoretical computer science on problems my collaborators and I have previously worked on, along with some comments.</p>
+    <p>The results should be taken to not have been verified and may contain errors. The references may be incomplete or even incorrect. Anybody is free to use these papers, results, and ideas for their own work as deemed fit.</p>
+  </header>
+
+  <main>
+    <h2>Papers</h2>
+
+    <!-- Copy just the article block and paste it after the closing comment marker.
+    <article id="paper-slug">
+      <h3><a href="files/paper-slug.pdf">Title of the paper</a></h3>
+      <div class="metadata">
+        <time datetime="YYYY-MM-DD">D Month YYYY</time>
+        <a href="files/paper-slug.pdf">[PDF]</a>
+        <a href="files/paper-slug.tex">[TeX]</a>
+      </div>
+      <details class="abstract">
+        <summary>Abstract</summary>
+        <p>The abstract goes here.</p>
+      </details>
+      <div class="comments">
+        <p><strong>My comments.</strong> A short personal note goes here.</p>
+      </div>
+    </article>
+    -->
+
+    <!-- Add papers here, newest first. -->
+    <article id="linear-field-optimal-list-decoding-rs">
+      <h3>Reed–Solomon Evaluation Sets over Linear-Size Fields: List Decoding, List Recovery, and Proximity Gaps in Arbitrary Characteristic</h3>
+      <div class="metadata">
+        <time datetime="2026-12-31">31st December 2026</time>
+        <a href="files/rs-optimal-list/pre-yz.pdf">[PDF pre YZ]</a>
+        <a href="files/rs-optimal-list/post-yz.pdf">[PDF post YZ (most recent)]</a>
+      </div>
+      <details class="abstract">
+        <summary>Abstract</summary>
+        <p>
+          How does the choice of the evaluation points, and the characteristic of the field,
+          affect the alphabet size of a Reed–Solomon code? We study evaluation points in a
+          field of size <math><mi>q</mi></math> and characteristic <math><mi>p</mi></math> chosen in three ways: selected
+          deterministically from a prescribed master set of <math alttext="\Gamma n"><mi mathvariant="normal">Γ</mi><mi>n</mi></math> candidates in a prime
+          field, with <math alttext="\Gamma"><mi mathvariant="normal">Γ</mi></math> a constant multiplier; uniformly at random; or as the first <math><mi>n</mi></math>
+          consecutive powers of a primitive element, following Yuan and Zhu.
+        </p>
+        <p>
+          Over prime fields, selection from a master set of <math alttext="Ln"><mi>L</mi><mi>n</mi></math> candidates gives average-radius
+          list decoding at the relaxed generalized Singleton bound with list size
+          <math alttext="L=\floor{(1-R)/\eps}"><mi>L</mi><mo>=</mo><mo>⌊</mo><mo>(</mo><mn>1</mn><mo>−</mo><mi>R</mi><mo>)</mo><mo>/</mo><mi>ε</mi><mo>⌋</mo></math> at radius <math alttext="1-R-\eps"><mn>1</mn><mo>−</mo><mi>R</mi><mo>−</mo><mi>ε</mi></math>, in deterministic polynomial time and in
+          logspace-uniform <math alttext="\mathrm{NC}"><mi>NC</mi></math>, simultaneously for every allowed dimension and every
+          finite extension of the coefficient field; the order <math alttext="Ln"><mi>L</mi><mi>n</mi></math> of the alphabet is necessary
+          for a guarantee covering every supplied prime. The same selection gives proximity gaps
+          and exact-support mutual correlated agreement at every trial radius up to <math alttext="1-R-\eps"><mn>1</mn><mo>−</mo><mi>R</mi><mo>−</mo><mi>ε</mi></math>
+          with error at most <math alttext="\min\{1,\ell L(e+1)/|F|\}"><mi>min</mi><mo>⁡</mo><mo>{</mo><mn>1</mn><mo>,</mo><mi>ℓ</mi><mi>L</mi><mo>(</mo><mi>e</mi><mo>+</mo><mn>1</mn><mo>)</mo><mo>/</mo><mo>|</mo><mi>F</mi><mo>|</mo><mo>}</mo></math> for received curves of degree <math alttext="\ell"><mi>ℓ</mi></math> and
+          error count <math><mi>e</mi></math>, from a multiplier <math alttext="O((\ell+1)/\eps+(\ell+2)!)"><mi>O</mi><mo>(</mo><mo>(</mo><mi>ℓ</mi><mo>+</mo><mn>1</mn><mo>)</mo><mo>/</mo><mi>ε</mi><mo>+</mo><mo>(</mo><mi>ℓ</mi><mo>+</mo><mn>2</mn><mo>)</mo><mo>!</mo><mo>)</mo></math>, with a matching lower
+          bound at the endpoint on every prime-field domain; and list recovery at mean agreement
+          <math alttext="R+\eps"><mi>R</mi><mo>+</mo><mi>ε</mi></math> with <math alttext="\ell\ge 2"><mi>ℓ</mi><mo>≥</mo><mn>2</mn></math> offered symbols and list size <math alttext="\ell^{(R+o_{R,\ell}(1))/\eps}"><msup><mi>ℓ</mi><mrow><mo>(</mo><mi>R</mi><mo>+</mo><msub><mi>o</mi><mrow><mi>R</mi><mo>,</mo><mi>ℓ</mi></mrow></msub><mo>(</mo><mn>1</mn><mo>)</mo><mo>)</mo><mo>/</mo><mi>ε</mi></mrow></msup></math>
+          from a multiplier <math alttext="(2\ell/\eps)^{O(1)}"><msup><mrow><mo>(</mo><mn>2</mn><mi>ℓ</mi><mo>/</mo><mi>ε</mi><mo>)</mo></mrow><mrow><mi>O</mi><mo>(</mo><mn>1</mn><mo>)</mo></mrow></msup></math>. The selection results also hold for a
+          uniformly random <math><mi>n</mi></math>-subset of the master set, with exponentially small failure
+          probability. Over suitable primes a power map forces a
+          multiplier of order <math alttext="\ell"><mi>ℓ</mi></math> for list recovery, and in characteristic two even width two
+          forces a linear list on every domain for field sizes up to <math alttext="(\eps n/2)2^{R/\eps}"><mo>(</mo><mi>ε</mi><mi>n</mi><mo>/</mo><mn>2</mn><mo>)</mo><msup><mn>2</mn><mrow><mi>R</mi><mo>/</mo><mi>ε</mi></mrow></msup></math>.
+        </p>
+        <p>
+          Over every prime power, for random evaluation and for consecutive powers, we obtain
+          average-radius list size at most <math alttext="(1-R)/\eps"><mo>(</mo><mn>1</mn><mo>−</mo><mi>R</mi><mo>)</mo><mo>/</mo><mi>ε</mi></math> at radius <math alttext="1-R-\eps"><mn>1</mn><mo>−</mo><mi>R</mi><mo>−</mo><mi>ε</mi></math> with alphabet size
+          <math alttext="\Theta_R(n/\eps)"><msub><mrow><mi mathvariant="normal">Θ</mi></mrow><mi>R</mi></msub><mo>(</mo><mi>n</mi><mo>/</mo><mi>ε</mi><mo>)</mo></math>, halving the leading constant of the random case over primes, and we
+          show that the leading constant is sharp in each fixed characteristic. For list recovery
+          the list size is <math alttext="\ell^{(R+o_{R,\ell}(1))/\eps}"><msup><mi>ℓ</mi><mrow><mo>(</mo><mi>R</mi><mo>+</mo><msub><mi>o</mi><mrow><mi>R</mi><mo>,</mo><mi>ℓ</mi></mrow></msub><mo>(</mo><mn>1</mn><mo>)</mo><mo>)</mo><mo>/</mo><mi>ε</mi></mrow></msup></math> as <math alttext="\eps"><mi>ε</mi></math> tends to zero at fixed <math><mi>R</mi></math>
+          and <math alttext="\ell"><mi>ℓ</mi></math>; over primes an alphabet of size <math alttext="O(n\ell/\eps)"><mi>O</mi><mo>(</mo><mi>n</mi><mi>ℓ</mi><mo>/</mo><mi>ε</mi><mo>)</mo></math> suffices, and over arbitrary
+          prime powers the least uniform alphabet size is <math alttext="n\ell^{\Theta_R(1/\eps)}"><mi>n</mi><msup><mi>ℓ</mi><mrow><msub><mrow><mi mathvariant="normal">Θ</mi></mrow><mi>R</mi></msub><mo>(</mo><mn>1</mn><mo>/</mo><mi>ε</mi><mo>)</mo></mrow></msup></math>, matching the
+          obstruction in characteristic two. For <math alttext="q=p"><mi>q</mi><mo>=</mo><mi>p</mi></math> the ordinary decoding and recovery lists
+          can be enumerated in polynomial time; in small characteristic the list bounds are
+          combinatorial. For large-output curve decoding at fixed rate and degree <math alttext="\ell"><mi>ℓ</mi></math>, the
+          required alphabet size is <math alttext="\Theta_{R,\ell}(n/\eps)"><msub><mrow><mi mathvariant="normal">Θ</mi></mrow><mrow><mi>R</mi><mo>,</mo><mi>ℓ</mi></mrow></msub><mo>(</mo><mi>n</mi><mo>/</mo><mi>ε</mi><mo>)</mo></math> over primes and
+          <math alttext="\Theta_{R,\ell}(n/\eps^2)"><msub><mrow><mi mathvariant="normal">Θ</mi></mrow><mrow><mi>R</mi><mo>,</mo><mi>ℓ</mi></mrow></msub><mo>(</mo><mi>n</mi><mo>/</mo><msup><mi>ε</mi><mn>2</mn></msup><mo>)</mo></math> over arbitrary prime powers. These alphabet sizes give
+          proximity gaps and exact-support mutual correlated agreement with error
+          <math alttext="\Theta_R(\ell n/(\eps q))"><msub><mrow><mi mathvariant="normal">Θ</mi></mrow><mi>R</mi></msub><mo>(</mo><mi>ℓ</mi><mi>n</mi><mo>/</mo><mo>(</mo><mi>ε</mi><mi>q</mi><mo>)</mo><mo>)</mo></math> at radius <math alttext="1-R-\eps"><mn>1</mn><mo>−</mo><mi>R</mi><mo>−</mo><mi>ε</mi></math>. Whether proximity gaps over prime
+          powers require the quadratic dependence on <math alttext="1/\eps"><mn>1</mn><mo>/</mo><mi>ε</mi></math> remains open.
+        </p>
+      </details>
+      <div class="comments">
+        <p>
+          <strong>Comments.</strong> We, Yihang (Kimi) Sun and Rohan Goyal, are interested in
+          finding explicit and random Reed–Solomon codes with optimal alphabet sizes for
+          properties such as list decoding, list recovery, and curve decoding (and so proximity
+          gaps). During FOCS 2026, we found (authentic weak handcrafted human construction)
+          an initial prime field explicit construction over large exponential fields; this was
+          a natural extension of prior works on subspace design codes.
+        </p>
+        <p>
+          Then, over successive rounds of prompting, GPT 6 and GPT 6.2 Astra improved the
+          alphabet size required first to be strongly exponential (exponent of alphabet size
+          independent of proximity to capacity). With many further rounds, this is improved
+          to linear—and in fact the correct alphabet size of
+          <math alttext="O(n/\epsilon)"><mi>O</mi><mo>(</mo><mi>n</mi><mo>/</mo><mi>ε</mi><mo>)</mo></math>—and
+          it also produced the same lower bound found in <a href="#rs-yz26">[YZ26]</a>.
+        </p>
+        <p>
+          Independently and concurrently, <a href="#rs-yz26">[YZ26]</a> used a broadly similar
+          technique but slightly different method and obtained a strongly explicit construction
+          using the observation that if <math alttext="\gamma"><mi>γ</mi></math> is the prime
+          field’s generator, then the construction
+          <math alttext="\gamma, \gamma^2, \dots, \gamma^n"><mi>γ</mi><mo>,</mo><msup><mi>γ</mi><mn>2</mn></msup><mo>,</mo><mo>…</mo><mo>,</mo><msup><mi>γ</mi><mi>n</mi></msup></math>
+          works. Using this paper, GPT 6.3 Astra was able to extend the results to fields of
+          all characteristics. We have attached our notes from both before and after
+          <a href="#rs-yz26">[YZ26]</a>. They are fully generated by Claude Fable 5.1 and
+          GPT 6.3 Astra, and mostly unverified including citations.
+        </p>
+        <p>
+          We are currently working on digesting the notes and have a preliminary understanding.
+          We plan to work on developing intuition and write an exposition over the next few
+          months as the techniques and ideas seem rather alien to us. We welcome any thoughts
+          or discussions around these problems!
+        </p>
+        <p class="reference" id="rs-yz26">
+          <b>[YZ26]</b> Chen Yuan and Ruiqi Zhu.
+          <cite>Explicit Reed–Solomon codes over fields of linear size: List decoding and
+          optimal mutual correlated agreement</cite>, December 2026.
+          <a href="https://arxiv.org/abs/2612.20746v2">arXiv:2612.20746v2</a>
+        </p>
+      </div>
+    </article>
+
+  </main>
+
+  <footer>Page template generated by Codex.</footer>
+</body>
+</html>
